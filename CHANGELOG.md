@@ -1,0 +1,3 @@
+# 0.3.0
+New: local node, sectioned UI, advanced VPS creation and live resizing, IP pool, port forwards, free VPS controls, health page, appearance system, command finder, user limits, suspend, expiry, login throttling, audit coverage, automatic DB migration.
+Fixed (from 0.2.1): installer wrote literal `\n` into the systemd unit and skipped the SSHX install; `lxc-cgroup` was called without `-n`; Ubuntu LXC templates used version numbers instead of release names (noble, jammy, focal); SSHX URL regex and wrapper script used escaped newlines; VERSION file said 0.2.0; reinstall was documented but unimplemented.
